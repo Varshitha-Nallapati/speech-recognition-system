@@ -1,0 +1,9 @@
+SpeechRecognition>=3.8.1
+# Optional: if your WAV is non-standard (like mp3 or needs conversion), install pydub and ffmpeg
+# pydub>=0.25.1
+sounddevice>=0.4.8
+scipy>=1.10.0
+pyttsx3>=2.90
+gTTS>=2.3.1
+# Optional: pydub + ffmpeg if you need MP3->WAV conversion or further processing
+# pydub>=0.25.1
