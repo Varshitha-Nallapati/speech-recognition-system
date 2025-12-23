@@ -70,16 +70,8 @@ Saving transcriptions
 python speech_to_text.py > transcription.txt
 ```
 
-If you want a one-line explanation to share:
-
-> Keep the Python script and the audio file in the same folder so the script can find `sample.wav` with a simple filename.
-
 Troubleshooting
 
 - "No sample.wav found": ensure `sample.wav` exists in this folder or pass a full path in the script.
 - Recording fails: check microphone permissions and that `sounddevice` supports your audio driver.
 - TTS issues: `pyttsx3` uses system voices (Windows SAPI); `gTTS` needs internet.
-
-Contact
-
-If you want, I can add: automatic transcription save, support for MP3 input, or cloud TTS examples.
